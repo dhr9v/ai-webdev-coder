@@ -1,0 +1,5 @@
+google-genai
+customtkinter
+python-dotenv
+rich
+watchdog
